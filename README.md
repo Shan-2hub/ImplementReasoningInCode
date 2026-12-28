@@ -1,5 +1,9 @@
 # Topic 3 — Implement Reasoning in Code
 
+**Live project showcase:** https://implement-reasoning-in-code-shan-2hubs-projects.vercel.app
+
+> The hosted page documents the implementation. Run the Python reasoning engine locally using the instructions below; live model calls require your own OpenAI API key.
+
 A practical OpenAI-backed reasoning assessment covering structured outputs, self-consistency, ReAct tool use, independent verification, and a 20-item benchmark.
 
 ## What is implemented
